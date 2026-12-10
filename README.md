@@ -1,84 +1,91 @@
-<h1 align="center">OpenNOW for Apple TV</h1>
+<div align="center">
 
-<p align="center">
-  <img src="logo.png" alt="OpenNOW logo" width="160" />
-</p>
+<img src="logo.png" alt="OpenNOW logo" width="140" />
 
-<p align="center">
-  <strong>An unofficial GeForce NOW client for Apple TV. tvOS only.</strong>
-</p>
+# OpenNOW for Apple TV
 
-<p align="center">
-  <a href="https://github.com/Lacrowx/OpenNOW/releases">
-    <img src="https://img.shields.io/github/v/release/Lacrowx/OpenNOW?include_prereleases&style=for-the-badge&label=Latest&color=brightgreen" alt="Latest release">
-  </a>
-  <a href="https://github.com/Lacrowx/OpenNOW/actions/workflows/tvos-build.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/Lacrowx/OpenNOW/tvos-build.yml?branch=tvos&style=for-the-badge&label=tvOS%20Build" alt="tvOS build">
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/github/license/Lacrowx/OpenNOW?style=for-the-badge" alt="License">
-  </a>
-</p>
+**The tvOS version of [OpenNOW](https://github.com/OpenCloudGaming/OpenNOW), the open-source GeForce NOW client.**<br>
+Play your GeForce NOW library on your TV, with a controller, at up to 120 Hz.
 
-> [!NOTE]
-> **This repository is for Apple TV only.** It is a fork of [OpenNOW](https://github.com/OpenCloudGaming/OpenNOW) that turns its iOS client into a native tvOS app. It is not an official OpenNOW release, and it is not maintained by the OpenNOW team.
->
-> Looking for OpenNOW on Windows, macOS, Linux, iPhone, iPad or Android? Use the [official OpenNOW repository](https://github.com/OpenCloudGaming/OpenNOW) instead.
+[![Latest release](https://img.shields.io/github/v/release/Lacrowx/OpenNOW-AppleTV?style=flat-square&label=release&color=76b900)](https://github.com/Lacrowx/OpenNOW-AppleTV/releases/latest)
+[![tvOS build](https://img.shields.io/github/actions/workflow/status/Lacrowx/OpenNOW-AppleTV/tvos-build.yml?branch=tvos&style=flat-square&label=tvOS%20build)](https://github.com/Lacrowx/OpenNOW-AppleTV/actions/workflows/tvos-build.yml)
+[![Platform](https://img.shields.io/badge/platform-tvOS%2027.1%2B-black?style=flat-square&logo=apple)](#what-you-need)
+[![License](https://img.shields.io/github/license/Lacrowx/OpenNOW-AppleTV?style=flat-square)](LICENSE)
+
+[Install](#install) · [Features](#features) · [120 Hz](#play-at-120-hz) · [Troubleshooting](#troubleshooting) · [Report a problem](https://github.com/Lacrowx/OpenNOW-AppleTV/issues)
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is the Apple TV (tvOS) app only.** It is an unofficial fork of OpenNOW that turns its iOS client into a native tvOS app, and it is not maintained by the OpenNOW team.
+> For Windows, macOS, Linux, iPhone, iPad or Android, use the [official OpenNOW repository](https://github.com/OpenCloudGaming/OpenNOW).
+
+<table>
+  <tr>
+    <td><img src="ios/OpenNOWtvOS/Screenshots/home.jpg" alt="Home screen" /></td>
+    <td><img src="ios/OpenNOWtvOS/Screenshots/sign-in.jpg" alt="Sign-in with a QR code" /></td>
+  </tr>
+  <tr>
+    <td><img src="ios/OpenNOWtvOS/Screenshots/queue.jpg" alt="Queue screen" /></td>
+    <td><img src="ios/OpenNOWtvOS/Screenshots/settings.jpg" alt="Settings" /></td>
+  </tr>
+</table>
+
+## Features
 
 | | |
 |---|---|
-| ![Sign-in with a QR code](ios/OpenNOWtvOS/Screenshots/sign-in.jpg) | ![Home](ios/OpenNOWtvOS/Screenshots/home.jpg) |
-| ![Queue screen](ios/OpenNOWtvOS/Screenshots/queue.jpg) | ![Settings](ios/OpenNOWtvOS/Screenshots/settings.jpg) |
-
-## What it does
-
-- Plays your GeForce NOW library on the TV, with hardware video decoding.
-- A console-style home screen made for the Siri Remote and game controllers. Sign in by scanning a QR code with your phone.
-- [120 Hz](#play-at-120-hz) at 1080p and 1440p, HDR, and 5.1 or 7.1 surround sound when your TV or receiver supports it.
-- PlayStation, Xbox and other controllers, up to four players. DualSense pads show PlayStation button prompts and rumble.
-- Your running and recently played games on the Apple TV Home screen (Top Shelf).
+| 📺 **Made for the TV** | A console-style home screen for the Siri Remote and game controllers. Sign in by scanning a QR code with your phone. |
+| ⚡ **Fast streaming** | Hardware video decoding, and [120 Hz](#play-at-120-hz) at 1080p and 1440p. |
+| 🌈 **HDR and surround** | HDR10, and 5.1 or 7.1 surround sound when your TV or receiver supports it. |
+| 🎮 **Controllers** | PlayStation, Xbox and other pads, up to four players. DualSense shows PlayStation button prompts and rumbles. |
+| 🏠 **Top Shelf** | Your running and recently played games on the Apple TV Home screen. |
+| 🔔 **Update notice** | The app tells you when a new version is out. |
 
 The full list, with known limits, is in the [Apple TV app README](ios/OpenNOWtvOS/README.md).
 
 ## What you need
 
-- An **Apple TV** on **tvOS 27.1** or later.
-- A **Mac** with **Xcode** (free in the Mac App Store).
-- A free **Apple ID**. A paid developer account works too, but is not needed.
-- A **game controller**. The Siri Remote can browse and sign in, but cannot play.
-- Your own **GeForce NOW account**.
+- An **Apple TV** on **tvOS 27.1** or later
+- A **Mac** with **Xcode** (free in the Mac App Store)
+- A free **Apple ID** (a paid developer account works too, but is not needed)
+- A **game controller**: the Siri Remote can browse and sign in, but cannot play
+- Your own **GeForce NOW account**
 
-There is no App Store or TestFlight version. You install the app on your own Apple TV from your Mac. It takes about 20 minutes the first time.
+There is no App Store or TestFlight version. You install the app on your Apple TV from your Mac, which takes about 20 minutes the first time.
 
-### Tested on
+<details>
+<summary><strong>Tested setups</strong></summary>
 
 | Apple TV | tvOS | TV | 120 Hz | HDR10 | Surround | Controller |
 |---|---|---|---|---|---|---|
 | Apple TV 4K (4th generation), Ethernet | 27.2 | TCL C8L | ✅ 1440p and 1080p | ✅ | ✅ 7.1 (measured, not heard on a receiver) | ✅ DualSense |
 
-Other Apple TV models and TVs should work but have not been tried. If yours works or doesn't, please [say so in an issue](https://github.com/Lacrowx/OpenNOW/issues) so it can be added here.
+Other Apple TV models and TVs should work but have not been tried. If yours works or doesn't, please [say so in an issue](https://github.com/Lacrowx/OpenNOW-AppleTV/issues) so it can be added here.
 
-## Install it (3 steps)
+</details>
+
+## Install
 
 ### 1. Set up Xcode
 
 1. Install **Xcode** from the Mac App Store and open it once. When it asks which platforms to download, tick **tvOS**.
 2. In Xcode, open **Xcode → Settings → Accounts**, press **+**, choose **Apple ID** and sign in.
 
-### 2. Connect your Apple TV to the Mac
+### 2. Pair your Apple TV with the Mac
 
 The Apple TV and the Mac must be on the same network.
 
-1. On the Apple TV, open **Settings → Remotes and Devices → Remote App and Devices**. Leave this screen open.
-2. On the Mac, in Xcode, open **Window → Devices and Simulators**. Your Apple TV appears on the left. Select it, press **Pair**, and type the code shown on the TV.
+1. On the Apple TV, open **Settings → Remotes and Devices → Remote App and Devices** and leave this screen open.
+2. On the Mac, in Xcode, open **Window → Devices and Simulators**. Select your Apple TV on the left, press **Pair**, and type the code shown on the TV.
 3. If the Apple TV later asks you to turn on **Developer Mode**, turn it on and let it restart.
 
 ### 3. Run the installer
 
-Open the **Terminal** app on your Mac, paste these two lines and press Return:
+Open the **Terminal** app on your Mac and run these two commands:
 
 ```bash
-git clone --depth 1 https://github.com/Lacrowx/OpenNOW.git OpenNOW-AppleTV && cd OpenNOW-AppleTV
+git clone --depth 1 https://github.com/Lacrowx/OpenNOW-AppleTV.git && cd OpenNOW-AppleTV
 ```
 
 ```bash
@@ -87,18 +94,26 @@ sh ios/OpenNOWtvOS/BuildScripts/install.sh
 
 The installer checks your setup and tells you what to fix if something is missing. It asks which Apple ID and which Apple TV to use, builds the app and opens it on your TV. If Homebrew tools are missing it installs them, or asks you to install [Homebrew](https://brew.sh) first.
 
-That's it. OpenNOW is now on your Apple TV's Home screen.
+That's it: **OpenNOW** is now on your Apple TV's Home screen.
 
-### Keeping it running
+### Keep it running
 
 - **Free Apple ID:** Apple lets apps you install yourself run for **7 days**. After that the app no longer opens. Run the installer again to reinstall it; your sign-in and settings stay.
-- **Updating to a new version:** open Terminal and run:
+- **Update to a new version:**
 
   ```bash
   cd OpenNOW-AppleTV && git pull && sh ios/OpenNOWtvOS/BuildScripts/install.sh
   ```
 
-### If something goes wrong
+<details>
+<summary><strong>Other ways to install</strong></summary>
+
+- **By hand in Xcode:** the step-by-step version is in the [Apple TV app README](ios/OpenNOWtvOS/README.md#install-on-your-apple-tv).
+- **Unsigned IPA:** each [release](https://github.com/Lacrowx/OpenNOW-AppleTV/releases) has an unsigned `.ipa` for sideloading tools that sign it with your own Apple ID. It has not been tried with any sideloading tool yet, so the installer above is the tested way.
+
+</details>
+
+## Troubleshooting
 
 | What you see | What to do |
 |---|---|
@@ -106,19 +121,11 @@ That's it. OpenNOW is now on your Apple TV's Home screen.
 | "Xcode has no Apple account yet" | Sign in under **Xcode → Settings → Accounts**, then run the installer again. |
 | The build fails with a signing or provisioning error | Check you are signed in under **Xcode → Settings → Accounts**. With a free Apple ID you can have at most 3 apps installed this way at a time; remove another one if needed. |
 | You picked the wrong Apple ID or Apple TV | Delete `ios/OpenNOWtvOS/Signing.local.xcconfig` (Apple ID) or `ios/OpenNOWtvOS/BuildScripts/deploy.local` (Apple TV) and run the installer again. |
-| Anything else | The full build log is `Build/tvos-device-build.log`. [Open an issue](https://github.com/Lacrowx/OpenNOW/issues) and attach it. |
-
-<details>
-<summary><strong>Other ways to install</strong></summary>
-
-- **By hand in Xcode:** the step-by-step version is in the [Apple TV app README](ios/OpenNOWtvOS/README.md#install-on-your-apple-tv).
-- **Unsigned IPA:** each [release](https://github.com/Lacrowx/OpenNOW/releases) has an unsigned `.ipa` for sideloading tools that sign it with your own Apple ID. It has not been tried with any sideloading tool yet, so the installer above is the tested way.
-
-</details>
+| Anything else | The full build log is `Build/tvos-device-build.log`. [Open an issue](https://github.com/Lacrowx/OpenNOW-AppleTV/issues) and attach it. |
 
 ## Play at 120 Hz
 
-The Apple TV can send 120 Hz to the TV only below 4K: at **1440p** or **1080p**. OpenNOW switches the TV to that mode for you.
+The Apple TV sends 120 Hz to the TV only below 4K: at **1440p** or **1080p**. OpenNOW switches the TV to that mode for you.
 
 You need:
 
@@ -136,21 +143,22 @@ Then, in OpenNOW:
 
 Start a game. The TV's own info screen should now show 120 Hz. HDR works at 120 Hz too.
 
-Good to know:
-
-- **4K at 120 fps does not work.** The Apple TV has no 4K 120 Hz mode, so the TV stays at 60 Hz, and in testing a 4K 120 fps stream also decoded too slowly and skipped frames. Use 1440p.
-- **When you leave the app:** **When You Leave the App** (next to Display Mode) decides whether the TV goes back to its own mode at once, after a short break (the default), or stays at the app's mode.
-- Use a wired network if you can. 120 fps sends twice as many frames, so Wi-Fi hiccups show up more.
+> [!TIP]
+> - **4K at 120 fps does not work.** The Apple TV has no 4K 120 Hz mode, so the TV stays at 60 Hz, and in testing a 4K 120 fps stream also decoded too slowly and skipped frames. Use 1440p.
+> - **When You Leave the App** (next to Display Mode) decides whether the TV goes back to its own mode at once, after a short break (the default), or stays at the app's mode.
+> - Use a wired network if you can. 120 fps sends twice as many frames, so Wi-Fi hiccups show up more.
 
 ## Problems and ideas
 
-Report problems with the Apple TV app [here](https://github.com/Lacrowx/OpenNOW/issues), not to the official OpenNOW project. Please include your Apple TV model, tvOS version and controller.
+Report problems with the Apple TV app [in this repository's issues](https://github.com/Lacrowx/OpenNOW-AppleTV/issues), not to the official OpenNOW project. Please include your Apple TV model, tvOS version and controller.
 
 ## About this repository
 
-Everything for the Apple TV app is in [`ios/OpenNOWtvOS/`](ios/OpenNOWtvOS). It builds the shared sources of the official iOS client in [`ios/OpenNOWiOS/`](ios/OpenNOWiOS) for tvOS.
-
-The other folders (`opennow-stable/`, `native/`, `locales/` and so on) are the official OpenNOW desktop app. They stay in this fork only so the Apple TV work can be sent back to the official project; they are not built, tested or supported here.
+| Folder | What it is |
+|---|---|
+| [`ios/OpenNOWtvOS/`](ios/OpenNOWtvOS) | The Apple TV app: tvOS shell, Top Shelf, build and install scripts |
+| [`ios/OpenNOWiOS/`](ios/OpenNOWiOS) | The official iOS client, whose shared sources the Apple TV app builds for tvOS |
+| `opennow-stable/`, `native/`, `locales/`, … | The official OpenNOW desktop app, kept only so the Apple TV work can be sent back upstream. Not built, tested or supported here. |
 
 The goal is to get the Apple TV app into official OpenNOW.
 
@@ -158,4 +166,4 @@ The goal is to get the Apple TV app into official OpenNOW.
 
 OpenNOW is an independent community project and is not affiliated with, endorsed by, or sponsored by NVIDIA or Apple. NVIDIA and GeForce NOW are trademarks of NVIDIA Corporation; Apple TV and tvOS are trademarks of Apple Inc. You must use your own GeForce NOW account.
 
-OpenNOW is licensed under the [MIT License](LICENSE). Thanks to the [OpenNOW](https://github.com/OpenCloudGaming/OpenNOW) team and contributors for the client this port is built on.
+Licensed under the [MIT License](LICENSE). Thanks to the [OpenNOW](https://github.com/OpenCloudGaming/OpenNOW) team and contributors for the client this port is built on.

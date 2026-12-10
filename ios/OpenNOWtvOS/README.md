@@ -111,7 +111,7 @@ This writes `Build/OpenNOW-tvOS-<version>-unsigned.ipa`, an unsigned Release bui
 
 ## Report a problem
 
-This port is not an official OpenNOW release, so please report problems with it at [Lacrowx/OpenNOW](https://github.com/Lacrowx/OpenNOW/issues), not to the upstream project. The in-app "Report a Problem" form of the iOS client is left out on Apple TV for the same reason.
+This port is not an official OpenNOW release, so please report problems with it at [Lacrowx/OpenNOW-AppleTV](https://github.com/Lacrowx/OpenNOW-AppleTV/issues), not to the upstream project. The in-app "Report a Problem" form of the iOS client is left out on Apple TV for the same reason.
 
 ## Tests
 
