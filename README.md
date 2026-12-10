@@ -33,14 +33,12 @@ Play your GeForce NOW library on your TV, with a controller, at up to 120 Hz.
 
 ## Features
 
-| | |
-|---|---|
-| 📺 **Made for the TV** | A console-style home screen for the Siri Remote and game controllers. Sign in by scanning a QR code with your phone. |
-| ⚡ **Fast streaming** | Hardware video decoding, and [120 Hz](#play-at-120-hz) at 1080p and 1440p. |
-| 🌈 **HDR and surround** | HDR10, and 5.1 or 7.1 surround sound when your TV or receiver supports it. |
-| 🎮 **Controllers** | PlayStation, Xbox and other pads, up to four players. DualSense shows PlayStation button prompts and rumbles. |
-| 🏠 **Top Shelf** | Your running and recently played games on the Apple TV Home screen. |
-| 🔔 **Update notice** | The app tells you when a new version is out. |
+- 📺 **Made for the TV:** a console-style home screen for the Siri Remote and game controllers. Sign in by scanning a QR code with your phone.
+- ⚡ **Fast streaming:** hardware video decoding, and [120 Hz](#play-at-120-hz) at 1080p and 1440p.
+- 🌈 **HDR and surround:** HDR10, and 5.1 or 7.1 surround sound when your TV or receiver supports it.
+- 🎮 **Controllers:** PlayStation, Xbox and other pads, up to four players. DualSense shows PlayStation button prompts and rumbles.
+- 🏠 **Top Shelf:** your running and recently played games on the Apple TV Home screen.
+- 🔔 **Update notice:** the app tells you when a new version is out.
 
 The full list, with known limits, is in the [Apple TV app README](ios/OpenNOWtvOS/README.md).
 
