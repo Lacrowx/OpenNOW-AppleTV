@@ -1430,6 +1430,10 @@ struct SettingsView: View {
                         Text(accent.label)
                     } icon: {
                         Circle().fill(accent.color)
+                            #if os(tvOS)
+                            // The TV's picker row does not size a label's icon; unsized, the dot fills the panel.
+                            .frame(width: 24, height: 24)
+                            #endif
                     }
                     .tag(accent)
                 }
