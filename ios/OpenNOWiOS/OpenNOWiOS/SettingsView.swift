@@ -1871,7 +1871,7 @@ struct SettingsView: View {
             LabeledContent("Build", value: buildNumber)
             LabeledContent("Platform", value: OpenNOWPlatform.displayName)
             #if os(tvOS)
-            LabeledContent("Apple TV port", value: "Unofficial fork · github.com/Lacrowx/OpenNOW")
+            LabeledContent("Apple TV port", value: "Unofficial fork · github.com/Lacrowx/OpenNOW-AppleTV")
             #endif
             SettingsWebLink(title: "OpenNOW Repository", systemImage: "chevron.left.forwardslash.chevron.right",
                             url: URL(string: "https://github.com/OpenCloudGaming/OpenNOW")!)

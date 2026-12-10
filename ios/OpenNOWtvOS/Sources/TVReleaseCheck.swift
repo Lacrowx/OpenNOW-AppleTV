@@ -7,7 +7,7 @@ struct TVRelease: Equatable, Codable {
     let name: String
     let url: URL
 
-    static let repository = "Lacrowx/OpenNOW"
+    static let repository = "Lacrowx/OpenNOW-AppleTV"
     static let tagPrefix = "tvos-v"
     static let releasesPage = URL(string: "https://github.com/\(repository)/releases")!
     /// What updates an installed copy, as the fork's README gives it.
