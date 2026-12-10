@@ -707,7 +707,8 @@ struct SettingsView: View {
     }
 
     private var accountConnectorsSection: some View {
-        Section("Game Store Connections") {
+        let isBusy = store.loadingAccountConnectors || store.connectorActionStore != nil
+        return Section("Game Store Connections") {
             if store.loadingAccountConnectors && store.accountConnectors.isEmpty {
                 HStack {
                     ProgressView()
@@ -742,6 +743,30 @@ struct SettingsView: View {
 
                         if store.connectorActionStore == connector.store {
                             ProgressView()
+                                .accessibilityLabel("Updating \(connector.label)")
+                        } else if connector.canSyncLibrary {
+                            Button("Sync Library") {
+                                Task { await store.syncAccountLibrary(connector) }
+                            }
+                            .buttonStyle(.bordered)
+                            .disabled(isBusy)
+                            .accessibilityLabel("Sync \(connector.label) library")
+
+                            #if os(tvOS)
+                            // A focused "…" menu shows no highlight on the TV, so offer Disconnect directly.
+                            Button("Disconnect", role: .destructive) { connectorPendingDisconnect = connector }
+                                .buttonStyle(.bordered)
+                                .disabled(isBusy)
+                            #else
+                            Menu {
+                                Button("Disconnect", role: .destructive) { connectorPendingDisconnect = connector }
+                            } label: {
+                                Image(systemName: "ellipsis")
+                                    .minimumHitTarget()
+                            }
+                            .disabled(isBusy)
+                            .accessibilityLabel("Manage \(connector.label)")
+                            #endif
                         } else if connector.isLinked {
                             Button("Disconnect", role: .destructive) {
                                 connectorPendingDisconnect = connector
@@ -763,6 +788,12 @@ struct SettingsView: View {
                     }
                     .padding(.vertical, 3)
                 }
+            }
+
+            if let feedback = store.connectorSyncFeedback {
+                Text(feedback.message)
+                    .font(.footnote)
+                    .foregroundStyle(feedback.failed ? Color.red : Color.secondary)
             }
 
             Button {
